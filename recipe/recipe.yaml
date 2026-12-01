@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.4.3"
+  version: "3.0.0"
 
 package:
   name: tadc
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/NOAA-CO-OPS/CO-OPS-Tidal-Analysis-Datum-Calculator/archive/v${{ version }}.tar.gz
-  sha256: 82121f851ca1ad195da1c3f11d9272d7a33afbf26832bc607ae50d71fe7e855b
+  sha256: 119729ec793f565d60938da4d027ededd818199d5cc0653fef18182bcbcaa7f4
 
 build:
   number: 0
